@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Raphael Fakhri — Applied AI & Systems Architect</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Selected work by Raphael Fakhri — Building autonomous, enterprise-grade AI platforms that safeguard data integrity and enhance system reliability." />
+  <meta name="theme-color" content="#0b0f19" />
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+  <!-- The new cursor follower is a simple div handled by CSS -->
+  <div class="cursor-light"></div>
+
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="site-header" role="banner">
+    <div class="wrap head">
+      <a class="brand" href="#" aria-label="Raphael Fakhri">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <img
+          class="brand-avatar"
+          src="profile.jpg"
+          alt=""
+          width="40" height="40"
+          loading="eager" decoding="async"
+          sizes="40px"
+          srcset="profile.jpg 1x, profile.jpg 2x"
+        />
+        <span class="brand-text">Raphael&nbsp;Fakhri</span>
+      </a>
+      
+      <nav class="nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="waTop" class="btn btn-primary">WhatsApp</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="h1">Applied AI & <br><span class="light">Resilient Systems</span></h1>
+            <p class="lead fade">
+              I’m Raphael Fakhri, an engineer building autonomous, enterprise-grade AI platforms that safeguard data integrity and enhance system reliability.
+            </p>
+            <div class="cta-buttons">
+              <button id="waHero" class="btn btn-primary">Discuss a Project</button>
+              <a href="#projects" class="btn btn-ghost">View My Work</a>
+            </div>
+          </div>
+          <aside class="stats">
+            <div class="stat reveal">
+              <div class="stat-num" style="color: var(--brand);">99.99%</div>
+              <div class="stat-label">Target Uptime for HA Systems</div>
+              <div class="progress" style="--p:99.99%;"><span></span></div>
+            </div>
+            <div class="stat reveal">
+              <div class="stat-num" style="color: var(--accent);">200+</div>
+              <div class="stat-label">Features Shipped On Schedule</div>
+              <div class="progress" style="--p:100%; background:linear-gradient(90deg, #8aff80, #22c55e);"><span></span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="h2">Selected Projects</h2>
+          <p class="muted">Enterprise reliability × Research-grade rigor</p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- WaveMark -->
+          <article class="card reveal" aria-labelledby="wm-title">
+            <div class="card-head">
+              <div class="pill">2025 · Cardinal Health — WaveMark</div>
+              <h3 id="wm-title" class="h3">Autonomous Data Integrity Platform</h3>
+            </div>
+            <p>
+              Eliminated recurring manual data intervention with an LLM-powered agent that autonomously detects and reconciles mismatches between critical systems.
+            </p>
+            <ul class="bullets">
+              <li>Engineered an enterprise-grade pipeline with MLOps & security best practices.</li>
+              <li>Championed AI as a developer-augmenting force for safeguarding data fidelity.</li>
+            </ul>
+            <div class="stack">
+              <span>Python</span><span>FastAPI</span><span>PyTorch</span><span>MLflow</span><span>PostgreSQL</span><span>Docker</span>
+            </div>
+            <div class="sparkline" role="img" aria-label="Manual fixes trending to zero">
+              <svg viewBox="0 0 100 32" preserveAspectRatio="none">
+                <polyline points="0,28 15,22 30,18 45,14 60,10 75,6 100,4" style="stroke:#22c55e; stroke-width:2; fill:none; stroke-linecap:round; stroke-linejoin:round;"/>
+              </svg>
+              <small class="muted">Manual fixes → 0</small>
+            </div>
+          </article>
+          <!-- AUB Mediterraneo -->
+          <article class="card reveal" aria-labelledby="aub-title">
+            <div class="card-head">
+              <div class="pill">2023–2025 · AUB Mediterraneo</div>
+              <h3 id="aub-title" class="h3">High-Availability University Platform</h3>
+            </div>
+            <p>
+              Delivered a 50+ page platform supporting <strong>20,000+ visitors at launch</strong> with <strong>99.99% uptime</strong>,
+              built on a modular architecture with performance-tuned media pipelines.
+            </p>
+            <ul class="bullets">
+              <li>Shipped over 200 feature requests on a rigorous schedule.</li>
+              <li>Integrated <em>pdf.js</em> and <em>jsTree</em> for rich, interactive content navigation.</li>
+            </ul>
+            <div class="stack">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>pdf.js</span><span>jsTree</span>
+            </div>
+            <div class="meters">
+              <div class="meter">
+                <label>Uptime</label>
+                <div class="bar" style="--val:99.99%;" aria-hidden="true"><span></span></div>
+                <small class="muted">99.99% at launch</small>
+              </div>
+              <div class="meter">
+                <label>Features</label>
+                <div class="bar" style="--val:100%;" aria-hidden="true"><span></span></div>
+                <small class="muted">200+ shipped</small>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-cta" aria-label="Contact">
+      <div class="wrap cta-grid">
+        <div class="cta-copy">
+          <h2 class="h2">Let’s build reliable intelligence.</h2>
+          <p class="lead">Share your system’s bottlenecks or data challenges—I’ll respond with a clear path forward.</p>
+          <div class="cta-buttons">
+            <button id="waBottom" class="btn btn-primary">WhatsApp</button>
+            <a class="btn" href="mailto:fakhri.raphael@gmail.com">Email</a>
+            <a class="btn btn-ghost" href="https://github.com/RaphaelFakhri" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-ghost" href="https://lb.linkedin.com/in/raphaelfakhri" target="_blank" rel="noopener">LinkedIn</a>
+
+          </div>
+        </div>
+        <aside class="card side">
+          <h3 class="h3">Details</h3>
+          <ul class="meta">
+            <li>Beirut, Lebanon</li>
+            <li><a href="tel:+96171881367">(+961) 71-881-367</a></li>
+            <li><a href="mailto:fakhri.raphael@gmail.com">fakhri.raphael@gmail.com</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap foot">
+      <small>© <span id="year"></span> Raphael Fakhri</small>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
